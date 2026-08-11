@@ -1,0 +1,7 @@
+-r requirements.txt
+
+# Test and lint toolchain. Never installed on the serving image.
+pytest==9.1.1
+pytest-cov==7.0.0
+httpx==0.28.1
+ruff==0.15.3

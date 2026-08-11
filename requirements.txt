@@ -1,0 +1,17 @@
+# Web framework and ASGI runtime.
+# uvicorn is already pulled in by fastapi[standard]; it is pinned explicitly
+# because it is the process that actually runs in production.
+fastapi[standard]==0.141.1
+uvicorn[standard]==0.52.1
+
+# Configuration and request/response validation.
+pydantic==2.13.4
+pydantic-settings==2.15.0
+python-dotenv==1.2.2
+
+# Model artefact loading and inference.
+joblib==1.5.3
+scikit-learn==1.9.0
+xgboost==3.4.0
+pandas==3.0.5
+numpy==2.5.2
